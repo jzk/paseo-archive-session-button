@@ -3,7 +3,9 @@
   "name": "Archive session button",
   "description": "Adds an Archive button above the composer to archive the current session.",
   "icon": "assets/icon.png",
-  "media": [],
+  "media": [
+    "assets/screenshot.png"
+  ],
   "requirements": {
     "paseo": ">=0.21.5"
   }
